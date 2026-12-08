@@ -224,3 +224,7 @@ __marimo__/
 
 # Ignore Files CSV
 extractedData/*.csv
+otros/
+itemRecord/*.DAT
+logs/*.*
+output/*.*
