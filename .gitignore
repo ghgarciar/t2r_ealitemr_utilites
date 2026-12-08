@@ -228,3 +228,4 @@ otros/
 itemRecord/*.DAT
 logs/*.*
 output/*.*
+extractedMarketplaceItems/*.*
